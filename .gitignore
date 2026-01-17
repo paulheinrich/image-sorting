@@ -1,0 +1,11 @@
+*.JPG
+*.jpg
+*.jpeg
+*.png
+*.PNG
+*.bmp
+*.mp4
+*.MOV
+test_image_folder*
+test_image_output_folder*
+venv_image_sorting
